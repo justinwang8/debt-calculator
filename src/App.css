@@ -1,0 +1,365 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.debt-form-wrapper,
+.results-wrapper {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.debt-form {
+  width: 100%;
+  max-width: 800px;
+  background: #e3f2fd;
+  border: 2px solid #90caf9;
+  color: #222;
+  box-shadow: 0 2px 16px rgba(144,202,249,0.12);
+  padding: 2rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: left;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.debt-form h2 {
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+.debt-form p {
+  margin: 0 0 1.5rem 0;
+  line-height: 1.5;
+}
+
+.debt-form .table-wrapper {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.debt-form table {
+  width: 100%;
+  min-width: 650px;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.debt-form table th:nth-child(1) { width: 25%; }
+.debt-form table th:nth-child(2) { width: 30%; }
+.debt-form table th:nth-child(3) { width: 15%; }
+.debt-form table th:nth-child(4) { width: 30%; }
+
+.debt-form table td:nth-child(1) { width: 25%; }
+.debt-form table td:nth-child(2) { width: 30%; }
+.debt-form table td:nth-child(3) { width: 15%; }
+.debt-form table td:nth-child(4) { width: 30%; }
+
+.debt-form th {
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  padding: 0.3em 0.5em;
+  text-align: left;
+}
+
+.debt-form th, .debt-form td {
+  padding: 0.75rem 0.5rem;
+  word-break: break-word;
+  vertical-align: middle;
+}
+
+
+
+.debt-form input[type="text"],
+.debt-form input[type="number"] {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 1.1rem;
+  padding: 0.6em 1em;
+  border-radius: 8px;
+  border: 1px solid #90caf9;
+  background: #fff;
+  margin: 0.2em 0;
+  color: #000;
+  box-shadow: 0 1px 4px rgba(144,202,249,0.08);
+  transition: border-color 0.2s;
+}
+
+.debt-form .button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.debt-form .button-group button {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+  background: #fff;
+  color: #222;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.debt-form .button-group button:hover {
+  background: #e3f2fd;
+}
+
+.remove-debt-btn {
+  background: #fff;
+  border: 1px solid #90caf9;
+  border-radius: 4px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: normal;
+  color: #666;
+  transition: all 0.2s;
+  margin: 0;
+  margin-left: 0.5rem;
+}
+
+.remove-debt-btn:hover {
+  background: #e3f2fd;
+  border-color: #1976d2;
+  color: #333;
+}
+
+.results-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(144,202,249,0.12);
+  padding: 2rem;
+  width: 100%;
+  max-width: 800px;
+  color: black;
+  box-sizing: border-box;
+}
+
+.results-box h2 {
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+.results-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sliders {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.sliders div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sliders label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.sliders input[type="range"] {
+  width: 100%;
+}
+
+.results-row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.results-col {
+  flex: 1;
+  min-width: 280px;
+  background: #e3f2fd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.results-col p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.results-col p:nth-child(even) {
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+.results-box button {
+  margin-top: 2rem;
+  padding: 0.75rem 2rem;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+  background: #e3f2fd;
+  color: #222;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background-color 0.2s;
+}
+
+.results-box button:hover {
+  background: #bbdefb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #root {
+    padding: 0.5rem;
+  }
+  
+  .debt-form-wrapper,
+  .results-wrapper {
+    padding: 0.5rem;
+  }
+  
+  .debt-form {
+    padding: 1.5rem;
+  }
+  
+  .debt-form th {
+    font-size: 0.7rem;
+    padding: 0.5rem 0.25rem;
+  }
+  
+  .debt-form th, .debt-form td {
+    padding: 0.5rem 0.25rem;
+  }
+  
+  .debt-form input[type="text"],
+  .debt-form input[type="number"] {
+    font-size: 1rem;
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .results-box {
+    padding: 1.5rem;
+  }
+  
+  .results-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .results-col {
+    min-width: auto;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #root {
+    padding: 0.25rem;
+  }
+  
+  .debt-form-wrapper,
+  .results-wrapper {
+    padding: 0.25rem;
+  }
+  
+  .debt-form {
+    padding: 1rem;
+  }
+  
+  .results-box {
+    padding: 1rem;
+  }
+  
+  .debt-form .button-group {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .debt-form .button-group button {
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  .debt-form .table-wrapper {
+    margin: 1rem 0;
+  }
+  
+  .debt-form table {
+    min-width: 550px;
+  }
+  
+  .remove-debt-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+    margin-left: 0.25rem;
+  }
+}
+
